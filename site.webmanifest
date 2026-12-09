@@ -1,0 +1,16 @@
+{
+  "name": "Phytomem One",
+  "short_name": "Phytomem One",
+  "description": "Phytomem One daily memory, focus and clarity tablet information and ordering guide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF5",
+  "theme_color": "#3B1D63",
+  "icons": [
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

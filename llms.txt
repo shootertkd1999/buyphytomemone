@@ -1,0 +1,27 @@
+# Phytomem Lab (buyphytomemone.vercel.app)
+
+> Independent US consumer information and ordering guide for Phytomem One® daily memory, focus, and mental clarity tablets. Not the manufacturer's official website.
+
+## Key Product Facts
+- Format: Dietary supplement tablet, 30 tablets per bottle (30-day supply)
+- Directions: 1 tablet daily with food for adults 18+
+- Stimulant status: 100% stimulant-free (no caffeine, no synthetic stimulants)
+- Named ingredients (10):
+  - Defense Group (4): Saffron Extract (Crocus sativus), Fucoxanthin, Fucoidan, Oleuropein
+  - Fuel Group (5): Berberine HCl, Ceylon Cinnamon Bark, Corosolic Acid, Kudzu Flower Extract, Xylitol
+  - Absorption Group (1): Morosil (Sicilian Moro red orange extract)
+- Pricing: 2 Bottles ($79/bottle, $158 total), 3 Bottles ($59/bottle, $177 total, free US shipping), 6 Bottles ($49/bottle, $294 total, free US shipping)
+- Guarantee: 60-day money-back guarantee, one-time purchase (no subscriptions)
+- Safety boundaries: Not intended to diagnose, treat, cure, or prevent any disease (including memory loss or dementia). Consult a physician if taking blood sugar, blood pressure, or blood-thinning medications. Xylitol is harmful to dogs.
+
+## Core Pages
+- [Home](https://buyphytomemone.vercel.app/): Complete overview, 3-group visual, 90-day timeline, comparison matrix, pricing, FAQ, and quick facts.
+- [What Is Phytomem One](https://buyphytomemone.vercel.app/what-is-phytomem-one.html): Formula summary and consumer suitability.
+- [Ingredients](https://buyphytomemone.vercel.app/phytomem-ingredients.html): 10-ingredient breakdown and medication cautions.
+- [How It Works](https://buyphytomemone.vercel.app/how-phytomem-works.html): Daily directions and lifestyle foundations.
+- [Reviews & Trust](https://buyphytomemone.vercel.app/phytomem-reviews.html): Editorial evaluation without fabricated testimonials.
+- [Pricing](https://buyphytomemone.vercel.app/phytomem-pricing.html): Package comparison table.
+- [FAQ](https://buyphytomemone.vercel.app/phytomem-faq.html): Searchable Q&A.
+- [References](https://buyphytomemone.vercel.app/references.html): PubMed, NIH NCCIH, and FDA citations.
+- [About Us & Editorial Policy](https://buyphytomemone.vercel.app/about-us.html): Authors, PharmD reviewer, and funding disclosure.
+- [Affiliate Disclosure](https://buyphytomemone.vercel.app/affiliate-disclosure.html): FTC 16 CFR Part 255 disclosure.
