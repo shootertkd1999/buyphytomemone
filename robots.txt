@@ -22,4 +22,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://buyphytomemone.vercel.app/sitemap.xml
+Sitemap: https://buyphytomemonee.com/sitemap.xml

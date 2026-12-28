@@ -1,6 +1,6 @@
 # Run this PowerShell script AFTER deploying to Vercel to notify Bing & IndexNow immediately.
 param(
-  [string]$HostDomain = "buyphytomemone.vercel.app",
+  [string]$HostDomain = "buyphytomemonee.com",
   [string]$Key = "bb973b77c4464696ab4d109331ab34fa"
 )
 

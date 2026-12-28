@@ -2,7 +2,7 @@
 window.PMX_CONFIG = {
   siteName: "Phytomem Lab",
   brandName: "Phytomem One",
-  siteUrl: "https://buyphytomemone.vercel.app",
+  siteUrl: "https://buyphytomemonee.com",
   affiliateOrderUrl: "https://3f7dfju76gp7rr2bvt0iu1sq0k.hop.clickbank.net/?&tid=unitedstates",
-  supportEmail: "editorial@buyphytomemone.vercel.app"
+  supportEmail: "editorial@buyphytomemonee.com"
 };

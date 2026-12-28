@@ -1,4 +1,4 @@
-# Phytomem Lab (buyphytomemone.vercel.app)
+# Phytomem Lab (buyphytomemonee.com)
 
 > Independent US consumer information and ordering guide for Phytomem One® daily memory, focus, and mental clarity tablets. Not the manufacturer's official website.
 
@@ -15,13 +15,13 @@
 - Safety boundaries: Not intended to diagnose, treat, cure, or prevent any disease (including memory loss or dementia). Consult a physician if taking blood sugar, blood pressure, or blood-thinning medications. Xylitol is harmful to dogs.
 
 ## Core Pages
-- [Home](https://buyphytomemone.vercel.app/): Complete overview, 3-group visual, 90-day timeline, comparison matrix, pricing, FAQ, and quick facts.
-- [What Is Phytomem One](https://buyphytomemone.vercel.app/what-is-phytomem-one.html): Formula summary and consumer suitability.
-- [Ingredients](https://buyphytomemone.vercel.app/phytomem-ingredients.html): 10-ingredient breakdown and medication cautions.
-- [How It Works](https://buyphytomemone.vercel.app/how-phytomem-works.html): Daily directions and lifestyle foundations.
-- [Reviews & Trust](https://buyphytomemone.vercel.app/phytomem-reviews.html): Editorial evaluation without fabricated testimonials.
-- [Pricing](https://buyphytomemone.vercel.app/phytomem-pricing.html): Package comparison table.
-- [FAQ](https://buyphytomemone.vercel.app/phytomem-faq.html): Searchable Q&A.
-- [References](https://buyphytomemone.vercel.app/references.html): PubMed, NIH NCCIH, and FDA citations.
-- [About Us & Editorial Policy](https://buyphytomemone.vercel.app/about-us.html): Authors, PharmD reviewer, and funding disclosure.
-- [Affiliate Disclosure](https://buyphytomemone.vercel.app/affiliate-disclosure.html): FTC 16 CFR Part 255 disclosure.
+- [Home](https://buyphytomemonee.com/): Complete overview, 3-group visual, 90-day timeline, comparison matrix, pricing, FAQ, and quick facts.
+- [What Is Phytomem One](https://buyphytomemonee.com/what-is-phytomem-one.html): Formula summary and consumer suitability.
+- [Ingredients](https://buyphytomemonee.com/phytomem-ingredients.html): 10-ingredient breakdown and medication cautions.
+- [How It Works](https://buyphytomemonee.com/how-phytomem-works.html): Daily directions and lifestyle foundations.
+- [Reviews & Trust](https://buyphytomemonee.com/phytomem-reviews.html): Editorial evaluation without fabricated testimonials.
+- [Pricing](https://buyphytomemonee.com/phytomem-pricing.html): Package comparison table.
+- [FAQ](https://buyphytomemonee.com/phytomem-faq.html): Searchable Q&A.
+- [References](https://buyphytomemonee.com/references.html): PubMed, NIH NCCIH, and FDA citations.
+- [About Us & Editorial Policy](https://buyphytomemonee.com/about-us.html): Authors, PharmD reviewer, and funding disclosure.
+- [Affiliate Disclosure](https://buyphytomemonee.com/affiliate-disclosure.html): FTC 16 CFR Part 255 disclosure.
