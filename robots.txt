@@ -1,25 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /order/
-
-User-agent: Googlebot
-Allow: /
-Disallow: /order/
-
-User-agent: Bingbot
-Allow: /
-Disallow: /order/
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
 
 Sitemap: https://buyphytomemonee.com/sitemap.xml
